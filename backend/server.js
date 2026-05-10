@@ -21,7 +21,7 @@ app.use("/api/ciudades", require("./routes/ciudadesRoutes"))
 
 app.use(errorHandler)
 
-const port = process.env.PORT || 5000
+const port = process.env.PORT || 5050
 
 app.listen(port, () => {
   console.log(`Servidor corriendo en el puerto ${port}`.yellow.bold)
